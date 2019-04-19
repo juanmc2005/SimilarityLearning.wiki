@@ -59,6 +59,7 @@ Compte-rendu du travail bibliographique. Losses : contrastive, triplet, center, 
 
 ## 19 avril 2019
 Présentation sur le travail bibliographique. Proposition des loss : contrastive, triplet, center, coco, arcface.
+
 **Prochaines 2 semaines (jusqu'au 03/05)**
 - Travailler sur l'implémentation des loss sur MNIST (comparer aussi avec softmax)
 - Optimiser la génération de paires pour contrastive loss (online par batch) pour réduire l'utilisation de RAM
