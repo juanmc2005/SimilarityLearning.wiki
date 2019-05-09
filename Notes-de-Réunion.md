@@ -65,3 +65,14 @@ Présentation sur le travail bibliographique. Proposition des loss : contrastive
 - Optimiser la génération de paires pour contrastive loss (online par batch) pour réduire l'utilisation de RAM
 - Statistiques descriptives du dataset STS2017 (2016, 2015 aussi peut-être ?) pour comprendre comment on peut créer des triplets
 - Lecture
+
+## 7 mai 2019
+Présentation sur le travail sur MNIST. Résultats des loss : cross entropy, contrastive, triplet, center, arcface.
+
+**Prochaines semaines**
+- Travailler sur l'implémentation de CoCo loss sur MNIST
+- Essayer la distance cosinus avec Center Loss
+- Changer la méthode de calcul d'accuracy où on utilise la classification finale au lieu de la distance (par exemple pour arcface). L'idée c'est de faire un calcul similaire à celui de la contrastive ou triplet loss
+- Dans le dataset STS, il y a des paires de phrases qui se répètent. Il faut enlever ces doublons
+- Calculer dans les statistiques STS le nombre de paires positives et négatives qu'on peut générer (total et par phrase)
+- Lecture
