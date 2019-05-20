@@ -76,3 +76,14 @@ Présentation sur le travail sur MNIST. Résultats des loss : cross entropy, con
 - Dans le dataset STS, il y a des paires de phrases qui se répètent. Il faut enlever ces doublons
 - Calculer dans les statistiques STS le nombre de paires positives et négatives qu'on peut générer (total et par phrase)
 - Lecture
+
+## 15 mai 2019
+
+**Prochaines semaines**
+- Créer des issues au lieu de notes dans l'onglet Projects
+- Essayer des marges avec différents ordres de grandeur pour triplet loss avec distance cosinus
+- **Futur :** changer la stratégie de sampling pour la triplet loss in-training
+- Attendre la doc de VoxCeleb et le modèle STS pour commencer avec des données réelles
+- Finir la création de triplets pour STS
+- Pour SV, commencer à tester avec softmax
+- Pour STS, commencer à tester avec contrastive/triplet
