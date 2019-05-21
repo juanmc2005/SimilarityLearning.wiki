@@ -87,3 +87,11 @@ Présentation sur le travail sur MNIST. Résultats des loss : cross entropy, con
 - Finir la création de triplets pour STS
 - Pour SV, commencer à tester avec softmax
 - Pour STS, commencer à tester avec contrastive/triplet
+
+## 21 mai 2019
+
+**Prochaines semaines**
+- Plotter les golden rating pour trouver un bon seuil pour le modèle STS
+- Créer les triplets avec les paires générées
+- Intégrer modèle STS
+- Se familiariser avec VoxCeleb et l'intégrer dans le code
