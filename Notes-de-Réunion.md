@@ -95,3 +95,14 @@ Présentation sur le travail sur MNIST. Résultats des loss : cross entropy, con
 - Créer les triplets avec les paires générées
 - Intégrer modèle STS
 - Se familiariser avec VoxCeleb et l'intégrer dans le code
+
+## 17 juin 2019
+**Corriger les bugs qui traînent**
+### STS
+- Vérifier que dans les paires générées il n'y a pas les mêmes paires en positif et négatif
+- Oublier l'augmentation de données pour l'instant et se concentrer sur contrastive et triplet loss
+- Enlever les paires avec un score < 1, parce qu'il s'agit de phrases qui n'ont rien à voir entre elles
+- Entraîner contrastive loss (dans un premier temps) avec différentes valeurs de seuil mais sans augmentation de paires (pour séparer entre + et -)
+### Vérification du Locuteur
+- Relancer les expériences avec un seuil plus faible et plus élevé
+- Ajouter des logs dans un fichier pour analyser après
